@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "members",
-  "version": "3.5.1",
-  "build": 227,
-  "commit": "404add069c35cb46bb5bb23e8c7ac110d2c0d214",
-  "published": "2026-11-27T12:30:47Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.5.1-b227/ZEN-3.5.1-b227.zip",
-  "size": 35044527,
-  "sha256": "00577e5337b29bbffbc532ebdc6134c59c61ea0f432deafb64201a4c5d95a595",
+  "version": "3.5.2",
+  "build": 229,
+  "commit": "3aa2ea2fa68693741f3af3a429176ddbba1fb372",
+  "published": "2026-12-18T19:51:05Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.5.2-b229/ZEN-3.5.2-b229.zip",
+  "size": 35063331,
+  "sha256": "d80c3d75f8b7922bc6722a82c11047d2b775625069fcec3654361523d64a1834",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,8 +17,7 @@
   "rollout_percent": 100,
   "important": false,
   "notes": [
-    "Performance: % shown beside every money figure",
-    "Weekly and monthly reports show the % too",
-    "Account detail card removed"
+    "Sweep: new Pending order only choice (no market order), same SL, TP and risk rules",
+    "The Sweep's additional order is now called its pending order"
   ]
 }
