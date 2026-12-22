@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "early",
-  "version": "3.5.2",
-  "build": 229,
-  "commit": "3aa2ea2fa68693741f3af3a429176ddbba1fb372",
-  "published": "2026-12-18T19:51:54Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.5.2-b229/ZEN-3.5.2-b229.zip",
-  "size": 35063331,
-  "sha256": "d80c3d75f8b7922bc6722a82c11047d2b775625069fcec3654361523d64a1834",
+  "version": "3.5.3",
+  "build": 230,
+  "commit": "ca4f99c125db7ab7880017c811fddc5f4782e808",
+  "published": "2026-12-22T10:20:24Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.5.3-b230/ZEN-3.5.3-b230.zip",
+  "size": 35078446,
+  "sha256": "d671fea0949da574646688467e0824116f9107fef5c0aedc533a056298380096",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,7 +17,10 @@
   "rollout_percent": 100,
   "important": false,
   "notes": [
-    "Sweep: new Pending order only choice (no market order), same SL, TP and risk rules",
-    "The Sweep's additional order is now called its pending order"
+    "Stops are retried for a minute after spread hour before a trade is closed",
+    "Part-filled closes are finished, on the master and on copies",
+    "Equity safety shutdown keeps going until everything is closed",
+    "Deposits and withdrawals no longer count in the daily loss limit",
+    "FTMO presets updated, with 1-Step and Instant added"
   ]
 }
