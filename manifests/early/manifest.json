@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "early",
-  "version": "3.5.3",
-  "build": 233,
-  "commit": "0c8d365f29acf9f477745c7dde7f312b51bc1336",
-  "published": "2026-12-22T18:48:36Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.5.3-b233/ZEN-3.5.3-b233.zip",
-  "size": 35074174,
-  "sha256": "cb9aac2454c12aad8d1fc7d4bce9291803915fb39f4f0153adcdce998d1e5cf7",
+  "version": "3.6",
+  "build": 234,
+  "commit": "e0ee95a91ea47faf69ba7cf7f3b5440b3975ad36",
+  "published": "2026-12-22T19:44:28Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.6-b234/ZEN-3.6-b234.zip",
+  "size": 35074631,
+  "sha256": "d3a330789579d0f1e34655f0cc04e29098c9308e3f98d6455ee4e79a795fb036",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,9 +17,10 @@
   "rollout_percent": 100,
   "important": false,
   "notes": [
-    "Tidy-up: less background work on copied accounts with loss limits",
-    "Opening and closing trades share the same order code",
-    "Unused code removed",
-    "Safety fixes and FTMO presets from build 230 are included"
+    "Daily loss limit is right on an account opened and funded the same day",
+    "Safety: refused stops are retried, part-filled closes finished, saved files have a second copy",
+    "Deposits and withdrawals no longer count towards the daily loss",
+    "FTMO 1-Step and Instant presets",
+    "Security updates"
   ]
 }
