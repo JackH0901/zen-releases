@@ -2,12 +2,12 @@
   "format": 1,
   "channel": "early",
   "version": "3.6",
-  "build": 234,
-  "commit": "e0ee95a91ea47faf69ba7cf7f3b5440b3975ad36",
-  "published": "2026-12-22T19:44:28Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.6-b234/ZEN-3.6-b234.zip",
+  "build": 235,
+  "commit": "275886c43ff10b7ad78baaefe935de04f0793bcc",
+  "published": "2026-12-23T10:17:57Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.6-b235/ZEN-3.6-b235.zip",
   "size": 35074631,
-  "sha256": "d3a330789579d0f1e34655f0cc04e29098c9308e3f98d6455ee4e79a795fb036",
+  "sha256": "3a8a2e3bdb735709b5f2197153b03ae9734de57cbeb787ae40f319bcbe49fec6",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,9 +17,8 @@
   "rollout_percent": 100,
   "important": false,
   "notes": [
-    "Daily loss limit is right on an account opened and funded the same day",
     "Safety: refused stops are retried, part-filled closes finished, saved files have a second copy",
-    "Deposits and withdrawals no longer count towards the daily loss",
+    "Daily loss limit: deposits and withdrawals no longer count, and new accounts are measured correctly",
     "FTMO 1-Step and Instant presets",
     "Security updates"
   ]
