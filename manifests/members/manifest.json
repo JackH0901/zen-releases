@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "members",
-  "version": "3.5.2",
-  "build": 229,
-  "commit": "3aa2ea2fa68693741f3af3a429176ddbba1fb372",
-  "published": "2026-12-18T19:51:05Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.5.2-b229/ZEN-3.5.2-b229.zip",
-  "size": 35063331,
-  "sha256": "d80c3d75f8b7922bc6722a82c11047d2b775625069fcec3654361523d64a1834",
+  "version": "3.6",
+  "build": 235,
+  "commit": "275886c43ff10b7ad78baaefe935de04f0793bcc",
+  "published": "2026-12-23T10:35:59Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.6-b235/ZEN-3.6-b235.zip",
+  "size": 35074631,
+  "sha256": "3a8a2e3bdb735709b5f2197153b03ae9734de57cbeb787ae40f319bcbe49fec6",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,7 +17,9 @@
   "rollout_percent": 100,
   "important": false,
   "notes": [
-    "Sweep: new Pending order only choice (no market order), same SL, TP and risk rules",
-    "The Sweep's additional order is now called its pending order"
+    "Safety: refused stops are retried, part-filled closes finished, saved files have a second copy",
+    "Daily loss limit: deposits and withdrawals no longer count",
+    "FTMO 1-Step and Instant presets",
+    "Security updates"
   ]
 }
