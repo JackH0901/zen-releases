@@ -2,12 +2,12 @@
   "format": 1,
   "channel": "early",
   "version": "4.0",
-  "build": 240,
-  "commit": "55297c15e683074df559a6c50f099d2c87157834",
-  "published": "2026-12-30T15:55:37Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v4.0-b240/ZEN-4.0-b240.zip",
-  "size": 35184181,
-  "sha256": "77327b38a94c4efac0e65d3d7fd9b6565faa4ccae5962945885bb9046b2fd513",
+  "build": 241,
+  "commit": "b85b7b311dcc7146be0a279b4dcafa398ebbb211",
+  "published": "2026-12-30T19:52:16Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v4.0-b241/ZEN-4.0-b241.zip",
+  "size": 35204250,
+  "sha256": "11d0a4a7b399a59501785e957a2e238aa481c1da2dae79ca62a40a647d108618",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,10 +17,9 @@
   "rollout_percent": 100,
   "important": true,
   "notes": [
-    "Trade gold, silver, US shares and indices such as US100 and JP225, in each market's own size",
-    "Closing times follow each market, US holidays and short days",
-    "Open-risk check refuses a new trade that could break a loss limit",
-    "Emergency shutdown (was Max account drawdown) stays on while other trades are open",
-    "Live Telegram message as a trade is placed and copied, new Status and Accounts screens"
+    "New option (off): ignore the spread hour candle for stops and the retest line",
+    "New option (off): ignore the opening candle on Sunday in the same way",
+    "A spread spike or one odd price no longer closes trades or shuts ZEN down",
+    "A stop held back only by a wide spread is waited for, up to an hour"
   ]
 }
