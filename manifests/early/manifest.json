@@ -2,12 +2,12 @@
   "format": 1,
   "channel": "early",
   "version": "3.7",
-  "build": 236,
-  "commit": "ac9f2ac96482b4683958f8531bd346713a1846b5",
-  "published": "2026-12-30T09:45:03Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.7-b236/ZEN-3.7-b236.zip",
-  "size": 35081614,
-  "sha256": "eeb6649fb2c015a35d4e9e8a98022fc0080ed5cd7037faf7fabad9a29ae6b2aa",
+  "build": 237,
+  "commit": "883d5f17ebe1afffef880c74f2445d641bff0874",
+  "published": "2026-12-30T11:02:07Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.7-b237/ZEN-3.7-b237.zip",
+  "size": 35081806,
+  "sha256": "7e769333775c7a3c99e06a519e328cdb5e50487e6ec78c6382ccede123447b36",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -15,12 +15,12 @@
     "trade_labels"
   ],
   "rollout_percent": 100,
-  "important": false,
+  "important": true,
   "notes": [
+    "ZEN sends you one Telegram message for every new version, with what is new",
     "Loss limits start fresh when MT5 changes account, and carry on if you change back",
     "A sudden equity of 0 must last 15 seconds before ZEN closes anything",
     "No trades or loss stops while MT5 is logged out or changing account",
-    "No market structure errors while MT5 changes account",
     "Update while MT5 is on your usual account"
   ]
 }
