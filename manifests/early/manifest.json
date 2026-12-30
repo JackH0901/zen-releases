@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "early",
-  "version": "3.6",
-  "build": 235,
-  "commit": "275886c43ff10b7ad78baaefe935de04f0793bcc",
-  "published": "2026-12-23T10:17:57Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.6-b235/ZEN-3.6-b235.zip",
-  "size": 35074631,
-  "sha256": "3a8a2e3bdb735709b5f2197153b03ae9734de57cbeb787ae40f319bcbe49fec6",
+  "version": "3.7",
+  "build": 236,
+  "commit": "ac9f2ac96482b4683958f8531bd346713a1846b5",
+  "published": "2026-12-30T09:45:03Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.7-b236/ZEN-3.7-b236.zip",
+  "size": 35081614,
+  "sha256": "eeb6649fb2c015a35d4e9e8a98022fc0080ed5cd7037faf7fabad9a29ae6b2aa",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,9 +17,10 @@
   "rollout_percent": 100,
   "important": false,
   "notes": [
-    "Safety: refused stops are retried, part-filled closes finished, saved files have a second copy",
-    "Daily loss limit: deposits and withdrawals no longer count, and new accounts are measured correctly",
-    "FTMO 1-Step and Instant presets",
-    "Security updates"
+    "Loss limits start fresh when MT5 changes account, and carry on if you change back",
+    "A sudden equity of 0 must last 15 seconds before ZEN closes anything",
+    "No trades or loss stops while MT5 is logged out or changing account",
+    "No market structure errors while MT5 changes account",
+    "Update while MT5 is on your usual account"
   ]
 }
