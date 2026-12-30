@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "early",
-  "version": "3.7",
-  "build": 238,
-  "commit": "0de0edd5f21fd08f2b370f95265560a19c24db01",
-  "published": "2026-12-30T11:20:15Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v3.7-b238/ZEN-3.7-b238.zip",
-  "size": 35081279,
-  "sha256": "6c1b8aa1db86ad8e8ab4fd6a3d4dbd9319c50f095dcc5bcb123a620e472c3faa",
+  "version": "4.0",
+  "build": 239,
+  "commit": "0ae5822430b93cd8955ea839e21c36ddedd17223",
+  "published": "2026-12-30T14:13:19Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v4.0-b239/ZEN-4.0-b239.zip",
+  "size": 35169736,
+  "sha256": "5b00ae9249427aecb694f255788654f2188b82cae4fea747ab6fa6520c4e4a2e",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,10 +17,10 @@
   "rollout_percent": 100,
   "important": true,
   "notes": [
-    "ZEN sends you one Telegram message for every new version, with what is new",
-    "Loss limits start fresh when MT5 changes account, and carry on if you change back",
-    "A sudden equity of 0 must last 15 seconds before ZEN closes anything",
-    "No trades or loss stops while MT5 is logged out or changing account",
-    "Update while MT5 is on your usual account"
+    "Gold, silver and US shares, on the master and copied accounts",
+    "US shares close 15 minutes before their market does (switch in Entries, Closing times)",
+    "Open-risk check: no new trade if every stop hit would break your loss limit",
+    "Live Telegram message while a trade is placed and copied, and a shorter /status",
+    "New Status and Accounts screens. Update while MT5 is on your usual account"
   ]
 }
