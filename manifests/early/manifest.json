@@ -2,25 +2,26 @@
   "format": 1,
   "channel": "early",
   "version": "4.0",
-  "build": 243,
-  "commit": "86d5480c631ee3b2ca982c9ec7b6f3349ee3a5ff",
-  "published": "2026-12-31T16:33:25Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v4.0-b243/ZEN-4.0-b243.zip",
-  "size": 35211543,
-  "sha256": "77d11d9f39738de573eb4b560ecfad6d4d70035ad03be45e1a36f543fc628d61",
+  "build": 244,
+  "commit": "75711ab1ce6cea3876227f6cc0fcf797c8f63c7f",
+  "published": "2026-12-31T18:26:58Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v4.0-b244/ZEN-4.0-b244.zip",
+  "size": 35268066,
+  "sha256": "8dd1dc00ad03ee1fa55d7b281d8cf24c82e7b510cf3d43e9b6c4718e49a49976",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
     "paused_by_group",
-    "trade_labels"
+    "trade_labels",
+    "manual_trades"
   ],
   "rollout_percent": 100,
   "important": true,
   "notes": [
     "Gold, silver, US shares and 15 indices, on your master and copied accounts, with their own hours",
+    "Type a trade from any system in Telegram: ZEN sizes it, places it and copies it to your accounts",
     "Spread spikes, odd prices or an MT5 account change no longer close trades or trigger loss limits",
     "Open-risk check: refuses a new trade that could take you past your daily or max loss limit",
-    "New Status and Accounts screens, and a live Telegram message as each trade is placed and copied",
-    "Options to ignore the spread hour and Sunday opening candles, and one message per new ZEN version"
+    "New Status and Accounts screens, a live trade message, and options to ignore spread hour candles"
   ]
 }
