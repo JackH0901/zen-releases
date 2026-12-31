@@ -2,12 +2,12 @@
   "format": 1,
   "channel": "early",
   "version": "4.0",
-  "build": 241,
-  "commit": "b85b7b311dcc7146be0a279b4dcafa398ebbb211",
-  "published": "2026-12-30T19:52:16Z",
-  "url": "https://github.com/JackH0901/zen-releases/releases/download/v4.0-b241/ZEN-4.0-b241.zip",
-  "size": 35204250,
-  "sha256": "11d0a4a7b399a59501785e957a2e238aa481c1da2dae79ca62a40a647d108618",
+  "build": 242,
+  "commit": "bb391e73e2051a5800ff75e26196cc8d697a7de0",
+  "published": "2026-12-31T15:51:42Z",
+  "url": "https://github.com/JackH0901/zen-releases/releases/download/v4.0-b242/ZEN-4.0-b242.zip",
+  "size": 35211252,
+  "sha256": "28db8f4cf9db178aac193c95fa56d44dfe351007c155526eb30b20a07c4746fc",
   "requires_from": "3.0",
   "safety_keys": [
     "dry_run",
@@ -17,9 +17,10 @@
   "rollout_percent": 100,
   "important": true,
   "notes": [
-    "New option (off): ignore the spread hour candle for stops and the retest line",
-    "New option (off): ignore the opening candle on Sunday in the same way",
-    "A spread spike or one odd price no longer closes trades or shuts ZEN down",
-    "A stop held back only by a wide spread is waited for, up to an hour"
+    "Gold, silver, US shares and 15 indices, on your master and copied accounts, with their own hours",
+    "Spread spikes, odd prices or an MT5 account change no longer close trades or trigger loss limits",
+    "Open-risk check: refuses a new trade that could take you past your daily or max loss limit",
+    "New Status and Accounts screens, and a live Telegram message as each trade is placed and copied",
+    "Options to ignore the spread hour and Sunday opening candles, and one message per new ZEN version"
   ]
 }
